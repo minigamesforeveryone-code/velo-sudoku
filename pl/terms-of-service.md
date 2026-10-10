@@ -1,25 +1,33 @@
 # Regulamin (Terms & Conditions)
 
-**Data ostatniej aktualizacji:** 25.08.2026
+**Data ostatniej aktualizacji:** 10.10.2026
+
+> **Podsumowanie zmian (10.10.2026):**
+> - Sekcja 3: Dodano zasady dotyczące monet w grze: czym są i jak można je zdobyć lub kupić w workach, że nie są pieniędzem ani środkiem płatniczym i nie mają wartości pieniężnej oraz gdzie są przechowywane i kiedy można je odzyskać.
+> - Sekcja 5: Dopisano, jak monety zachowują się przy scalaniu postępu z kilku urządzeń. Zasoby narzędzi i ustawienia gry opisano osobno.
+> - Pozostałe zmiany są redakcyjne i nie zmieniają treści.
 
 ### 1. Postanowienia wstępne
-Niniejszy Regulamin określa zasady korzystania z aplikacji mobilnej **Velo Sudoku** (zwanej dalej "Aplikacją"), stworzonej przez firmę **Dariusz Grebowiec Software Development** (zwaną dalej "Usługodawcą"). Pobierając lub korzystając z Aplikacji, Użytkownik wyraża zgodę na warunki niniejszego Regulaminu. Jeśli Użytkownik nie akceptuje tych warunków, nie powinien korzystać z Aplikacji.
+Niniejszy Regulamin określa zasady korzystania z aplikacji mobilnej **Velo Sudoku** (zwanej dalej „Aplikacją”), stworzonej przez firmę **Dariusz Grebowiec Software Development** (zwaną dalej „Usługodawcą”). Pobierając Aplikację lub korzystając z niej, Użytkownik akceptuje warunki niniejszego Regulaminu. Jeśli Użytkownik ich nie akceptuje, nie powinien korzystać z Aplikacji.
 
-### 2. Licencja i Prawa Autorskie
+### 2. Licencja i prawa autorskie
 Aplikacja oraz wszelkie zawarte w niej treści, kody źródłowe, grafiki i projekty stanowią własność intelektualną Usługodawcy. Użytkownik otrzymuje ograniczoną, niewyłączną licencję na korzystanie z Aplikacji do celów osobistych, niekomercyjnych. Zabronione jest kopiowanie, modyfikowanie, inżynieria wsteczna lub próby wyodrębnienia kodu źródłowego Aplikacji.
 
-### 3. Płatności i Zakupy w Aplikacji
-Aplikacja umożliwia dokonywanie dobrowolnych zakupów cyfrowych, w tym opcji "Usuń Reklamy" (Remove Ads).
+### 3. Płatności i zakupy w aplikacji
+Aplikacja oferuje dobrowolne zakupy cyfrowe: opcję „Usuń reklamy”, pakiety narzędzi do gry oraz worki monet.
 
-* **Obsługa płatności:** Wszystkie transakcje są realizowane bezpiecznie za pośrednictwem sklepu Google Play. Usługodawca nie gromadzi danych kart płatniczych Użytkownika.
-* **Zwroty:** Zgodnie z prawem konsumenckim, prawo do odstąpienia od umowy nie przysługuje w przypadku dostarczenia treści cyfrowych, które nie są zapisane na nośniku materialnym, jeżeli spełnianie świadczenia rozpoczęło się za wyraźną zgodą konsumenta. Wnioski o zwrot należy kierować do pomocy technicznej Google Play zgodnie z ich polityką.
-* **Usuwanie reklam:** Zakup "Usuń Reklamy" jest opłatą jednorazową i wyłącza reklamy sieci zewnętrznych (np. AdMob).
+* **Obsługa płatności:** Wszystkie transakcje obsługuje sklep Google Play. Usługodawca nie gromadzi danych kart płatniczych Użytkownika.
+* **Zwroty:** Zgodnie z prawem konsumenckim, prawo do odstąpienia od umowy nie przysługuje w przypadku dostarczenia treści cyfrowych, które nie są zapisane na nośniku materialnym, jeżeli spełnianie świadczenia rozpoczęło się za wyraźną zgodą konsumenta. Wnioski o zwrot należy kierować do pomocy technicznej Google Play zgodnie z jej zasadami.
+* **Usuwanie reklam:** Zakup „Usuń reklamy” jest opłatą jednorazową i wyłącza reklamy sieci zewnętrznych (np. AdMob).
+* **Monety:** Monety to waluta używana wyłącznie wewnątrz Aplikacji. Użytkownik dostaje je za grę (np. za rozwiązane plansze, nagrodę dzienną i serię dni) albo kupuje je w workach w sklepie Aplikacji. Wydaje je na funkcje gry, np. pominięcie reklamy, uratowanie serii albo narzędzia.
+* **Charakter monet:** Monety nie są pieniądzem ani środkiem płatniczym i nie mają wartości pieniężnej. Nie można ich wymienić na pieniądze, odsprzedać ani przenieść na inne konto. Zakup worka daje Użytkownikowi licencję na korzystanie z monet w Aplikacji.
+* **Przechowywanie monet i zakupów:** Monety oraz narzędzia z pakietów są zapisane na urządzeniu Użytkownika. Bez połączenia z Google Play Games odinstalowanie Aplikacji lub wyczyszczenie jej danych usuwa je, a Usługodawca nie może ich odtworzyć, bo nie ma serwera ani dostępu do danych Użytkownika. Może je przywrócić automatyczna kopia zapasowa Androida, jeśli Użytkownik ma ją włączoną. Po połączeniu z Google Play Games monety i narzędzia trafiają do kopii w chmurze (sekcja 5). Zakup „Usuń reklamy” przywraca sklep Google Play na tym samym koncie Google.
 
-### 4. Reklamy, Usługi Zewnętrzne i Zarządzanie Zgodami
-Aplikacja w wersji darmowej wyświetla reklamy dostarczane przez podmioty trzecie, w szczególności za pośrednictwem sieci **Google AdMob**. Ponadto Aplikacja korzysta z usług **Google Firebase** (Analytics, Crashlytics, Performance Monitoring) w celu analizy użycia i poprawy stabilności.
+### 4. Reklamy, usługi zewnętrzne i zarządzanie zgodami
+Aplikacja w wersji darmowej wyświetla reklamy dostarczane przez podmioty trzecie, w szczególności przez sieć **Google AdMob**. Do analizy użycia i poprawy stabilności Aplikacja korzysta z usług **Google Firebase** (Analytics, Crashlytics, Performance Monitoring).
 
-* **Zarządzanie Zgodami (CMP):** Użytkownik ma pełne prawo do zarządzania swoimi preferencjami dotyczącymi personalizacji reklam oraz analityki. Aplikacja wykorzystuje system zarządzania zgodami (Consent Management Platform) zgodny ze standardem IAB TCF v2.2.
-* **Niezależność Zgód:** Zgody na analitykę oraz zbieranie danych o błędach (Crashlytics) są zarządzane niezależnie od zgód na reklamy. Użytkownik może w dowolnej chwili wycofać lub zmienić swoje zgody z poziomu ustawień Aplikacji.
+* **Zarządzanie zgodami (CMP):** Użytkownik ma pełne prawo do zarządzania swoimi preferencjami dotyczącymi personalizacji reklam oraz analityki. Aplikacja wykorzystuje system zarządzania zgodami (Consent Management Platform) zgodny ze standardem IAB TCF v2.2.
+* **Niezależność zgód:** Zgody na analitykę oraz zbieranie danych o błędach (Crashlytics) są zarządzane niezależnie od zgód na reklamy. Użytkownik może w dowolnej chwili wycofać lub zmienić swoje zgody w ustawieniach Aplikacji.
 * Korzystając z darmowej wersji Aplikacji, Użytkownik przyjmuje do wiadomości, że mogą być wyświetlane reklamy podmiotów trzecich, na podstawie wyrażonych przez niego zgód.
 
 Linki do regulaminów dostawców usług zewnętrznych:
@@ -27,21 +35,23 @@ Linki do regulaminów dostawców usług zewnętrznych:
 * [Google AdMob](https://developers.google.com/admob/terms)
 * [Google Firebase](https://firebase.google.com/terms)
 
-### 5. Zapis w Chmurze (Google Play Games)
-Aplikacja umożliwia opcjonalne zapisywanie postępu na koncie Google Użytkownika za pośrednictwem **Google Play Games Services** — usługi prowadzonej przez Google.
+### 5. Zapis w chmurze (Google Play Games)
+Aplikacja umożliwia opcjonalne zapisywanie postępu na koncie Google Użytkownika za pośrednictwem **Google Play Games Services**, usługi prowadzonej przez Google.
 
-* **Charakter usługi:** Zapis w chmurze udostępniany jest w stanie "TAKI, JAKI JEST" ("AS IS") oraz "W MIARĘ DOSTĘPNOŚCI" ("AS AVAILABLE"). Usługodawca nie gwarantuje, że kopia w chmurze będzie zawsze istnieć, będzie kompletna lub możliwa do odtworzenia, i nie ponosi odpowiedzialności za postęp utracony wskutek niedostępności, wadliwego działania lub zakończenia tej usługi, ani wskutek zmian na koncie Google Użytkownika.
-* **Gra na kilku urządzeniach:** Aplikacja **scala** postęp zamiast go nadpisywać — wyniki gier, zamrożenia serii oraz ukończone wyzwania (plansze dnia, tygodnia i miesiąca wraz z nadrobionymi dniami i wykorzystanym limitem nadrabiania) ze wszystkich urządzeń są łączone, a zachowywana jest najdłuższa seria. Zasoby **oraz ustawienia gry** pochodzą z najnowszej zapisanej kopii — zmiana ustawień na jednym urządzeniu może więc zastąpić ustawienia zapisane wcześniej na innym. Ponieważ urządzenia mogą działać offline i zsynchronizować się później, stan wynikowy może różnić się od stanu widocznego wcześniej na pojedynczym urządzeniu.
-* **Dobrowolność:** Zapis w chmurze jest opcjonalny. Użytkownik może w każdej chwili wyłączyć go i usunąć swoją kopię w Ustawieniach Aplikacji. Szczegóły dotyczące zakresu danych znajdują się w Polityce Prywatności (sekcja 3D).
+* **Charakter usługi:** Zapis w chmurze jest udostępniany w stanie „TAKI, JAKI JEST” („AS IS”) i „W MIARĘ DOSTĘPNOŚCI” („AS AVAILABLE”). Usługodawca nie gwarantuje, że kopia w chmurze będzie zawsze istnieć, będzie kompletna lub możliwa do odtworzenia, i nie ponosi odpowiedzialności za postęp utracony wskutek niedostępności, wadliwego działania lub zakończenia tej usługi, ani wskutek zmian na koncie Google Użytkownika.
+* **Gra na kilku urządzeniach:** Aplikacja **scala** postęp, zamiast go nadpisywać. Wyniki gier, zamrożenia serii oraz ukończone wyzwania (plansze dnia, tygodnia i miesiąca wraz z nadrobionymi dniami i wykorzystanym limitem nadrabiania) ze wszystkich urządzeń są łączone, a zachowywana jest najdłuższa seria.
+* **Monety przy scalaniu:** Kupione monety są liczone osobno dla każdego zakupu, więc scalanie nie gubi zakupu z żadnego urządzenia i nie nalicza go dwa razy. Jeśli Użytkownik zdobywa lub wydaje monety w grze na dwóch urządzeniach, które w tym czasie nie synchronizują się z chmurą, saldo po scaleniu może nie uwzględniać wszystkich takich operacji z jednego z nich.
+* **Narzędzia i ustawienia:** Zapasy narzędzi oraz ustawienia gry pochodzą z najnowszej zapisanej kopii. Zmiana ustawień na jednym urządzeniu może więc zastąpić ustawienia zapisane wcześniej na innym. Ponieważ urządzenia mogą działać offline i zsynchronizować się później, stan wynikowy może różnić się od stanu widocznego wcześniej na pojedynczym urządzeniu.
+* **Dobrowolność:** Zapis w chmurze jest opcjonalny. Użytkownik może w każdej chwili go wyłączyć i usunąć swoją kopię w ustawieniach Aplikacji. Zakres danych opisuje Polityka Prywatności (sekcja 3D).
 
-### 6. Wyłączenie Odpowiedzialności
-Aplikacja jest dostarczana w stanie "TAK JAK JEST" ("AS IS"). Usługodawca dokłada wszelkich starań, aby Aplikacja działała poprawnie, ale nie gwarantuje jej bezbłędnego działania na każdym urządzeniu. W maksymalnym zakresie dozwolonym przez prawo, Usługodawca nie ponosi odpowiedzialności za jakiekolwiek bezpośrednie, pośrednie lub wynikowe szkody wynikające z korzystania z Aplikacji.
+### 6. Wyłączenie odpowiedzialności
+Aplikacja jest dostarczana w stanie „TAKI, JAKI JEST” („AS IS”). Usługodawca dba o to, aby Aplikacja działała poprawnie, ale nie gwarantuje jej bezbłędnego działania na każdym urządzeniu. W maksymalnym zakresie dozwolonym przez prawo Usługodawca nie ponosi odpowiedzialności za jakiekolwiek bezpośrednie, pośrednie lub wynikowe szkody wynikające z korzystania z Aplikacji.
 
 ### 7. Zmiany w Regulaminie
-Usługodawca zastrzega sobie prawo do wprowadzania zmian w niniejszym Regulaminie. O wszelkich zmianach Użytkownicy zostaną poinformowani poprzez aktualizację treści w Aplikacji lub na stronie z Regulaminem.
+Usługodawca zastrzega sobie prawo do wprowadzania zmian w niniejszym Regulaminie. O zmianach informuje w Aplikacji lub na stronie z Regulaminem.
 
-### 8. Prawo Właściwe
+### 8. Prawo właściwe
 W sprawach nieuregulowanych niniejszym Regulaminem zastosowanie mają przepisy prawa polskiego.
 
 ### 9. Kontakt
-W przypadku pytań dotyczących niniejszego Regulaminu prosimy o kontakt pod adresem e-mail: **minigamesforeveryone@gmail.com**.
+Pytania dotyczące niniejszego Regulaminu prosimy kierować na adres e-mail: **minigamesforeveryone@gmail.com**.
