@@ -91,7 +91,7 @@ Once the game is connected to Google Play Games, the User's progress is addition
 * **Purchases in the copy:** The copy contains Google Play purchase transaction IDs (purchase tokens) and the number of coins from each purchase. They ensure that the same purchase is neither credited twice nor lost when copies from several devices are merged. The contents of consumable purchases (coin bags and, in older versions of the App, tool packs) and whatever the User bought with coins are restored from this copy. One-time purchases such as "Remove Ads" are restored by the Google Play Store. Card and payment details are not part of the copy.
 * **Advertising consents (CMP/TCF) are not copied.** They stay on the device, so the User makes that choice again on a new phone.
 * **Data received from Play Games:** the player ID and the Play Games display name. These are used solely to show which profile the game is connected to. The Developer still has no backend server, no access to the User's Google account, and no way to read these copies outside the device.
-* **Turning it off:** *App Settings -> Cloud backup -> "Save progress" toggle*. New progress stops being saved immediately.
+* **Turning it off:** *App Settings -> Cloud backup -> "Back up progress" toggle*. New progress stops being saved immediately.
 * **Deleting it:** *App Settings -> "Delete cloud copy"*. Play Games data for this game — or the entire Play Games profile — can also be deleted directly at Google: https://support.google.com/googleplay/answer/9130646
 * Turning saving off does **not** delete a copy that already exists — these are two separate actions. The App asks about deleting the copy when saving is turned off.
 
