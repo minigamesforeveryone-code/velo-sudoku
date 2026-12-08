@@ -169,7 +169,7 @@ The table shows for what purpose, on what basis and for how long data is process
 **Consent is voluntary — what refusing means.** The App does not require any personal data, and each consent described here is voluntary. Refusing does not block the game. The effects are:
 * **no consent in the CMP form** — analytics stays off and ads are limited (not personalized); rewarded ads may then be available less often;
 * **no consent to crash and performance reports** — no reports are sent; the game works the same;
-* **no Google Play Games connection** — no cloud copy is created, so progress cannot be moved to another device this way;
+* **no Google Play Games connection** — no cloud copy is created. Progress cannot be moved to another device this way, and after uninstalling the App or clearing its data, progress, coins (including purchased ones) and the tools, themes and ad-free days bought with them may be lost. Only Android Auto Backup can then restore them, if it is turned on (section 5);
 * **notifications turned off** — the App does not remind the User to play.
 
 The Developer makes no decisions about Users based solely on automated processing. Personalized ads, if the User has consented to them, rely on profiling carried out by Google. The App does not process special categories of data (such as health data) or precise location.

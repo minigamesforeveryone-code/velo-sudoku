@@ -169,7 +169,7 @@ Tabela pokazuje, w jakim celu, na jakiej podstawie i jak długo przetwarzane są
 **Dobrowolność i skutki odmowy.** Aplikacja nie wymaga podania żadnych danych osobowych, a każda z opisanych zgód jest dobrowolna. Odmowa nie blokuje gry. Jej skutki są następujące:
 * **brak zgody w formularzu CMP** — analityka pozostaje wyłączona, a reklamy są ograniczone (bez personalizacji); reklamy z nagrodą mogą być wtedy rzadziej dostępne;
 * **brak zgody na raporty błędów i wydajności** — raporty nie są wysyłane; gra działa tak samo;
-* **brak połączenia z Google Play Games** — nie powstaje kopia w chmurze, więc postępu nie da się tą drogą przenieść na inne urządzenie;
+* **brak połączenia z Google Play Games** — nie powstaje kopia w chmurze. Postępu nie da się tą drogą przenieść na inne urządzenie, a po odinstalowaniu Aplikacji lub wyczyszczeniu jej danych postęp, monety (także kupione) oraz kupione za nie narzędzia, motywy i dni bez reklam mogą przepaść. Przywróci je wtedy tylko automatyczna kopia zapasowa Androida, jeśli jest włączona (sekcja 5);
 * **wyłączone powiadomienia** — Aplikacja nie przypomina o grze.
 
 Deweloper nie podejmuje wobec Użytkowników decyzji opartych wyłącznie na zautomatyzowanym przetwarzaniu. Reklamy spersonalizowane, jeśli Użytkownik się na nie zgodził, opierają się na profilowaniu prowadzonym przez Google. Aplikacja nie przetwarza danych szczególnych kategorii (np. o zdrowiu) ani dokładnej lokalizacji.
