@@ -9,7 +9,7 @@
 > - Section 3D: The cloud copy now also includes themes, the "Ad-free day", achievements and the model name of the device. Corrected the description of purchases: tool packs are no longer sold for money; tools are bought with coins.
 > - Section 6: The ad and analytics consent form appears after a short introduction to the game, not on first launch. Corrected how the consents relate: analytics and ads depend on the same consent to store information on the device.
 > - New sections 7–11: legal bases, retention periods and what refusing consent means, transfers outside the EEA, User rights (including how to request deletion of analytics data and crash reports) and complaints to a supervisory authority, children, and information for Users in the United States (state-law rights and how to opt out of targeted advertising). Contact is now section 12.
-> - Whole document: Settings paths now match version 2.0 of the App (*App settings -> Account & app*). Added how the Developer announces changes to this policy.
+> - Whole document: instead of full menu paths, the policy now says which part of the App settings or the Android system settings holds each option. Added how the Developer announces changes to this policy.
 
 > **Summary of changes (October 10, 2026):**
 > - Section 3D: The cloud copy now includes coins (counters of coins earned, purchased and spent), Google Play purchase transaction IDs together with the number of coins from each purchase, and daily puzzle medals (awarded weekly). Corrected the sentence about purchases: the contents of consumable purchases (coin bags, tool packs) are restored from the cloud copy, while the Google Play Store restores only one-time purchases such as "Remove Ads".
@@ -56,7 +56,7 @@ The App processes data in the following ways:
 * **Notifications (in-game reminders):** The App may display reminders about the User's daily streak, about the daily puzzle, and reminders to come back after a longer break. Notifications are created **solely on the User's device** — their content is not sent to the Developer or to any third party, and the App uses no server for this purpose. Reminders contain no advertising or commercial offers.
   * **Android 13 and later:** reminders require the User's consent — the system permission and a switch inside the App.
   * **Android 12 and earlier:** the system does not ask for this permission. The App turns reminders on by itself once, provided the App's notifications are not blocked in the system settings and the User has not made a choice about reminders before.
-  * **Turning them off:** at any time — *App settings -> Account & app -> Notifications -> "Enable notifications"*, or in the system settings. Once turned off, the App does not turn reminders back on by itself.
+  * **Turning them off:** at any time — in the App settings (the "Enable notifications" toggle) or in the Android system settings. Once turned off, the App does not turn reminders back on by itself.
 * **App permissions:** internet access and network state (ads, purchases, cloud save, analytics), Google Play purchases, the advertising ID (ads), vibration (touch feedback) and notifications (reminders). The App does not ask for access to location, contacts, the camera, the microphone or the User's files.
 
 ### 3. Third-Party Partners and Data Sharing
@@ -82,7 +82,7 @@ The App uses three Firebase services that are subject to **separate consent mech
    * These are managed by a **separate consent mechanism**, independent of the CMP and TCF.
    * Upon first app launch, an introductory form is displayed where the User decides whether to enable crash and performance reporting.
    * Without this consent, Crashlytics and Performance are completely disabled — no reports are sent.
-   * The User can change this decision at any time: *App settings -> Account & app -> Privacy & Terms -> "Manage"*, the "Stability & Performance" card (details in section 5).
+   * The User can change this decision at any time in the App settings, under "Privacy & Terms" (the "Stability & Performance" card; details in section 5).
 
 * Firebase Privacy Policy: https://firebase.google.com/support/privacy
 
@@ -92,13 +92,13 @@ The App uses Google Play services for in-app purchases. The Developer does not h
 **D. Google Play Games Services (Cloud Save)**
 Once the game is connected to Google Play Games, the User's progress is additionally saved to their Play Games profile ("Saved Games"), inside Google's infrastructure and linked to their Google account. This keeps progress available when changing phones or reinstalling the game.
 
-* **Connecting is optional:** The App never forces sign-in. Silent sign-in happens only if the User has previously enabled automatic sign-in for games in their Google Play Games settings. Otherwise no data is sent until the User taps "Connect" in the App (*App settings -> Account & app -> Cloud backup*).
+* **Connecting is optional:** The App never forces sign-in. Silent sign-in happens only if the User has previously enabled automatic sign-in for games in their Google Play Games settings. Otherwise no data is sent until the User taps "Connect" in the App settings (the "Cloud backup" section).
 * **Scope of copied data:** game statistics, best streak, streak freezes, in-game resources (tool stocks and coin counters: coins earned, purchased and spent), daily puzzle medals (awarded weekly), achievements, challenge progress (completed daily, weekly and monthly puzzles together with the make-up state), unlocked themes, an active "Ad-free day", as well as game settings and notification preferences, the crash- and performance-reporting consent, and the accepted version of the legal documents. The copy also contains the model name of the device it was saved from and the App version number.
 * **Purchases in the copy:** The copy contains Google Play purchase transaction IDs (purchase tokens) and the number of coins from each purchase. They ensure that the same purchase is neither credited twice nor lost when copies from several devices are merged. The contents of consumable purchases (coin bags and, in older versions of the App, tool packs) and whatever the User bought with coins are restored from this copy. One-time purchases such as "Remove Ads" are restored by the Google Play Store. Card and payment details are not part of the copy.
 * **Advertising consents (CMP/TCF) are not copied.** They stay on the device, so the User makes that choice again on a new phone.
 * **Data received from Play Games:** the player ID and the Play Games display name. These are used solely to show which profile the game is connected to. The Developer still has no backend server, no access to the User's Google account, and no way to read these copies outside the device.
-* **Turning it off:** *App settings -> Account & app -> Cloud backup -> "Back up progress" toggle*. New progress stops being saved immediately.
-* **Deleting it:** *App settings -> Account & app -> Cloud backup -> "Delete cloud copy"*. Play Games data for this game — or the entire Play Games profile — can also be deleted directly at Google: https://support.google.com/googleplay/answer/9130646
+* **Turning it off:** the "Back up progress" toggle in the App settings (the "Cloud backup" section). New progress stops being saved immediately.
+* **Deleting it:** the "Delete cloud copy" button in the same section of the App settings. Play Games data for this game — or the entire Play Games profile — can also be deleted directly at Google: https://support.google.com/googleplay/answer/9130646
 * Turning saving off does **not** delete a copy that already exists — these are two separate actions. The App asks about deleting the copy when saving is turned off.
 
 ### 4. Purpose of Actions
@@ -113,21 +113,21 @@ The User can delete their data in several ways.
 
 **Managing Game Progress (Local Data):**
 * **Deleting individual entries:** The User can manually delete selected results in the Statistics section.
-* **Complete data deletion:** To permanently delete all progress, uninstall the app or clear its data (*Android Settings -> Apps -> Velo Sudoku -> Storage -> Clear Data*). This also deletes the coins stored on the device and the tools, themes and ad-free days bought with them. The Developer cannot restore them; they can only be restored from a copy on the User's Google account, if one exists.
+* **Complete data deletion:** To permanently delete all progress, uninstall the app or clear its data in the Android system settings. This also deletes the coins stored on the device and the tools, themes and ad-free days bought with them. The Developer cannot restore them; they can only be restored from a copy on the User's Google account, if one exists.
 
 **Managing Copies on the Google Account:**
-* **Cloud copy (Play Games):** *App settings -> Account & app -> Cloud backup -> "Delete cloud copy"*. Deleting the copy does not affect the progress stored on the device. Play Games data for this game can also be deleted directly at Google: https://support.google.com/googleplay/answer/9130646
-* **Android's automatic app backup:** managed in the device's system settings (*Android Settings -> Google -> Backup*) and in the User's Google Drive.
+* **Cloud copy (Play Games):** the "Delete cloud copy" button in the App settings (the "Cloud backup" section). Deleting the copy does not affect the progress stored on the device. Play Games data for this game can also be deleted directly at Google: https://support.google.com/googleplay/answer/9130646
+* **Android's automatic app backup:** managed in the Android system settings (Google account backup) and in the User's Google Drive.
 
 **Managing Consents (External Data):**
-The User can withdraw or change their consents at any time: *App settings -> Account & app -> Privacy & Terms -> "Manage"*. This opens the "Privacy & Ads" screen:
+The User can withdraw or change their consents at any time in the App settings, under "Privacy & Terms" (the "Manage" button). This opens the "Privacy & Ads" screen:
 * **Ad and analytics consent** — the "Manage Consent" button reopens the CMP form. The button is visible where the form applies (section 6).
 * **Crash report and performance consent** — choose "I agree" or "I disagree" in the "Stability & Performance" card and confirm with "Save preferences".
 Withdrawing consent will immediately stop the transmission of relevant data to partners.
 
 **Advertising Data (Google):**
-The User can additionally reset their advertising identifier in device settings:
-* *Android Settings -> Google -> Ads -> Reset advertising ID* or *Delete advertising ID*.
+The User can additionally:
+* reset or delete their advertising identifier in the Android system settings (Google ads settings).
 * To manage data associated with your Google account, visit: https://myactivity.google.com/
 
 ### 6. GDPR (User Consent)
@@ -193,7 +193,7 @@ This section adds to the rest of the policy for residents of the United States. 
 
 * **Categories of data from the last 12 months:** identifiers (advertising ID, App installation ID, IP address), information about activity in the App (in-game events), approximate location derived from the IP address, device data, and purchase transaction IDs. Purposes and recipients are described in sections 3, 4 and 7.
 * **Selling and sharing data:** The Developer does not sell personal data for money. In some states, showing personalized ads through Google AdMob may be treated as "selling" or "sharing" data, or as targeted advertising. The Developer does not know the age of Users and does not knowingly sell or share the data of people under 16.
-* **How to opt out:** The App has no separate "Your Privacy Choices" ("Do Not Sell or Share My Personal Information") screen or link. To opt out of targeted advertising, use the system settings: *Android Settings -> Google -> Ads -> Delete advertising ID*. Android then gives apps an empty identifier, so the App has nothing to pass to the ad provider. The setting applies to every app on the device.
+* **How to opt out:** The App has no separate "Your Privacy Choices" ("Do Not Sell or Share My Personal Information") screen or link. To opt out of targeted advertising, delete the advertising identifier in the Android system settings (Google ads settings). Android then gives apps an empty identifier, so the App has nothing to pass to the ad provider. The setting applies to every app on the device.
 * **Rights under state laws:** Depending on the state, the User may have the right to access their data, receive a copy of it, have it corrected or deleted, and opt out of the sale of data, of targeted advertising and of profiling. A request sent to the address in section 12 is enough. We reply within 45 days. A refusal can be appealed by replying to the message that contains it. The limit described in section 9 (no server, and Users whose identity is unknown) applies to these requests as well.
 * **Equal treatment:** Using these rights does not change how the App treats the User.
 * **Automatic signals:** The App is not a browser, so it does not receive or respond to "Do Not Track" or "Global Privacy Control" signals.

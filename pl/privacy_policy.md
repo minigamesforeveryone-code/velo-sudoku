@@ -9,7 +9,7 @@
 > - Sekcja 3D: Kopia w chmurze obejmuje także motywy, „Dzień bez reklam”, osiągnięcia i nazwę modelu urządzenia. Sprostowano opis zakupów: pakiety narzędzi nie są już sprzedawane za pieniądze, narzędzia kupuje się za monety.
 > - Sekcja 6: Formularz zgód na reklamy i analitykę pojawia się po krótkim wprowadzeniu do gry, nie przy pierwszym uruchomieniu. Sprostowano opis zależności między zgodami: analityka i reklamy zależą od tej samej zgody na przechowywanie informacji na urządzeniu.
 > - Nowe sekcje 7–11: podstawy prawne, okresy przechowywania i skutki odmowy zgód, przekazywanie danych poza EOG, prawa Użytkownika (w tym sposób żądania usunięcia danych analitycznych i raportów błędów) oraz skarga do organu nadzorczego, dzieci, informacje dla Użytkowników z USA (prawa stanowe i sposób rezygnacji z reklamy ukierunkowanej). Kontakt to teraz sekcja 12.
-> - Cały dokument: ścieżki w Ustawieniach podano zgodnie z wersją 2.0 Aplikacji (*Ustawienia aplikacji -> Konto i aplikacja*). Dopisano, jak Deweloper informuje o zmianach polityki.
+> - Cały dokument: zamiast pełnych ścieżek podano, w której części ustawień Aplikacji albo systemu Android znajduje się dana opcja. Dopisano, jak Deweloper informuje o zmianach polityki.
 
 > **Podsumowanie zmian (10.10.2026):**
 > - Sekcja 3D: Kopia w chmurze obejmuje teraz monety (liczniki monet zdobytych, kupionych i wydanych), identyfikatory transakcji zakupów Google Play wraz z liczbą monet z każdego zakupu oraz medale plansz dnia (przyznawane co tydzień). Sprostowano zdanie o zakupach: zawartość zakupów zużywalnych (worki monet, pakiety narzędzi) odtwarza kopia w chmurze, a sklep Google Play przywraca tylko zakupy jednorazowe, takie jak „Usuń reklamy”.
@@ -56,7 +56,7 @@ Aplikacja przetwarza dane w następujący sposób:
 * **Powiadomienia (przypomnienia w grze):** Aplikacja może wyświetlać przypomnienia o serii dni, o planszy dnia oraz przypomnienia o powrocie po dłuższej przerwie w grze. Powiadomienia są tworzone **wyłącznie na urządzeniu Użytkownika** — ich treść nie jest wysyłana ani do Dewelopera, ani do żadnego podmiotu trzeciego, a Aplikacja nie korzysta w tym celu z serwera. Przypomnienia nie zawierają treści reklamowych ani ofert handlowych.
   * **Android 13 i nowsze:** przypomnienia wymagają zgody Użytkownika — uprawnienia systemowego oraz przełącznika w Aplikacji.
   * **Android 12 i starsze:** system nie pyta o to uprawnienie. Aplikacja jednorazowo włącza przypomnienia sama, o ile powiadomienia Aplikacji nie są zablokowane w ustawieniach systemu, a Użytkownik nie podjął wcześniej decyzji w sprawie przypomnień.
-  * **Wyłączenie:** w każdej chwili — *Ustawienia aplikacji -> Konto i aplikacja -> Powiadomienia -> „Włącz powiadomienia”* albo w ustawieniach systemu. Po wyłączeniu Aplikacja nie włącza przypomnień ponownie sama.
+  * **Wyłączenie:** w każdej chwili — w ustawieniach Aplikacji (przełącznik „Włącz powiadomienia”) albo w ustawieniach systemu Android. Po wyłączeniu Aplikacja nie włącza przypomnień ponownie sama.
 * **Uprawnienia Aplikacji:** dostęp do internetu i informacja o stanie sieci (reklamy, zakupy, kopia w chmurze, analityka), zakupy w Google Play, identyfikator reklamowy (reklamy), wibracje (reakcja na dotyk) oraz powiadomienia (przypomnienia). Aplikacja nie prosi o dostęp do lokalizacji, kontaktów, aparatu, mikrofonu ani plików Użytkownika.
 
 ### 3. Partnerzy zewnętrzni i udostępnianie danych
@@ -82,7 +82,7 @@ Aplikacja korzysta z trzech usług Firebase, które podlegają **oddzielnym mech
    * Są zarządzane **osobnym mechanizmem zgody**, niezależnym od CMP i TCF.
    * Przy pierwszym uruchomieniu aplikacji wyświetlany jest formularz powitalny, w którym Użytkownik decyduje o włączeniu raportowania błędów i wydajności.
    * Bez wyrażenia tej zgody Crashlytics i Performance są całkowicie wyłączone — żadne raporty nie są wysyłane.
-   * Użytkownik może zmienić tę decyzję w dowolnym momencie: *Ustawienia aplikacji -> Konto i aplikacja -> Prywatność i regulamin -> „Zarządzaj”*, karta „Stabilność i wydajność” (szczegóły w sekcji 5).
+   * Użytkownik może zmienić tę decyzję w dowolnym momencie w ustawieniach Aplikacji, w sekcji „Prywatność i regulamin” (karta „Stabilność i wydajność”; szczegóły w sekcji 5).
 
 * Polityka prywatności Firebase: https://firebase.google.com/support/privacy
 
@@ -92,13 +92,13 @@ Aplikacja korzysta z usług Google Play do obsługi zakupów w aplikacji. Dewelo
 **D. Google Play Games Services (Zapis w chmurze)**
 Po połączeniu gry z Google Play Games postęp Użytkownika jest dodatkowo zapisywany w jego profilu Play Games („Zapisane gry”), w infrastrukturze Google i powiązany z jego kontem Google. Dzięki temu postęp zostaje zachowany przy zmianie telefonu lub ponownej instalacji gry.
 
-* **Dobrowolność połączenia:** Aplikacja nigdy nie wymusza logowania. Ciche logowanie następuje wyłącznie wtedy, gdy Użytkownik wcześniej włączył automatyczne logowanie w grach w ustawieniach Google Play Games. W przeciwnym razie żadne dane nie są wysyłane, dopóki Użytkownik nie wybierze „Połącz” w Aplikacji (*Ustawienia aplikacji -> Konto i aplikacja -> Kopia w chmurze*).
+* **Dobrowolność połączenia:** Aplikacja nigdy nie wymusza logowania. Ciche logowanie następuje wyłącznie wtedy, gdy Użytkownik wcześniej włączył automatyczne logowanie w grach w ustawieniach Google Play Games. W przeciwnym razie żadne dane nie są wysyłane, dopóki Użytkownik nie wybierze „Połącz” w ustawieniach Aplikacji (sekcja „Kopia w chmurze”).
 * **Zakres kopiowanych danych:** statystyki gier, najdłuższa seria, zamrożenia serii, zasoby w grze (zapasy narzędzi oraz liczniki monet: zdobytych, kupionych i wydanych), medale plansz dnia (przyznawane co tydzień), osiągnięcia, postęp w wyzwaniach (ukończone plansze dnia, tygodnia i miesiąca oraz stan nadrabiania pominiętych dni), odblokowane motywy, aktywny „Dzień bez reklam”, a także ustawienia gry i preferencje powiadomień, zgoda na raporty o błędach i wydajności oraz informacja o zaakceptowanej wersji dokumentów prawnych. Kopia zawiera też nazwę modelu urządzenia, z którego została zapisana, oraz numer wersji Aplikacji.
 * **Zakupy w kopii:** Kopia zawiera identyfikatory transakcji zakupów Google Play (tokeny zakupów) i liczbę monet z każdego zakupu. Dzięki nim ten sam zakup nie zostanie naliczony dwa razy ani zgubiony przy scalaniu kopii z kilku urządzeń. Zawartość zakupów zużywalnych (worki monet, a w starszych wersjach Aplikacji także pakiety narzędzi) oraz to, co Użytkownik kupił za monety, odtwarza właśnie ta kopia. Zakupy jednorazowe, takie jak „Usuń reklamy”, przywraca sklep Google Play. Dane karty i płatności nie trafiają do kopii.
 * **Zgody reklamowe (CMP/TCF) nie są kopiowane.** Pozostają na urządzeniu, więc na nowym telefonie Użytkownik podejmuje tę decyzję od nowa.
 * **Dane otrzymywane z Play Games:** identyfikator gracza oraz nazwa wyświetlana Play Games. Służą wyłącznie do pokazania, z jakim profilem gra jest połączona. Deweloper nadal nie posiada serwera (backendu), nie ma dostępu do konta Google Użytkownika ani możliwości odczytania tych kopii poza urządzeniem.
-* **Wyłączenie:** *Ustawienia aplikacji -> Konto i aplikacja -> Kopia w chmurze -> przełącznik „Zapisuj postęp”*. Nowy postęp przestaje być zapisywany natychmiast.
-* **Usunięcie:** *Ustawienia aplikacji -> Konto i aplikacja -> Kopia w chmurze -> „Usuń kopię z chmury”*. Dane Play Games dla tej gry — albo cały profil Play Games — można też usunąć bezpośrednio u Google: https://support.google.com/googleplay/answer/9130646
+* **Wyłączenie:** przełącznik „Zapisuj postęp” w ustawieniach Aplikacji (sekcja „Kopia w chmurze”). Nowy postęp przestaje być zapisywany natychmiast.
+* **Usunięcie:** przycisk „Usuń kopię z chmury” w tej samej sekcji ustawień Aplikacji. Dane Play Games dla tej gry — albo cały profil Play Games — można też usunąć bezpośrednio u Google: https://support.google.com/googleplay/answer/9130646
 * Wyłączenie zapisu **nie** usuwa kopii, która już istnieje — to dwie osobne czynności. Aplikacja pyta o usunięcie kopii przy wyłączaniu zapisu.
 
 ### 4. Cel działań
@@ -113,21 +113,21 @@ Użytkownik może usunąć swoje dane na kilka sposobów.
 
 **Zarządzanie postępem gry (dane lokalne):**
 * **Usuwanie pojedynczych wpisów:** Użytkownik ma możliwość ręcznego usunięcia wybranych wyników w sekcji Statystyk.
-* **Całkowite usunięcie danych:** Aby trwale usunąć wszystkie postępy, należy odinstalować aplikację lub wyczyścić jej dane (*Ustawienia Androida -> Aplikacje -> Velo Sudoku -> Pamięć -> Wyczyść dane*). Usuwa to również zapisane na urządzeniu monety oraz kupione za nie narzędzia, motywy i dni bez reklam. Deweloper nie może ich odtworzyć; można je przywrócić tylko z kopii na koncie Google Użytkownika, jeśli taka istnieje.
+* **Całkowite usunięcie danych:** Aby trwale usunąć wszystkie postępy, należy odinstalować aplikację lub wyczyścić jej dane w ustawieniach systemu Android. Usuwa to również zapisane na urządzeniu monety oraz kupione za nie narzędzia, motywy i dni bez reklam. Deweloper nie może ich odtworzyć; można je przywrócić tylko z kopii na koncie Google Użytkownika, jeśli taka istnieje.
 
 **Zarządzanie kopiami na koncie Google:**
-* **Kopia w chmurze (Play Games):** *Ustawienia aplikacji -> Konto i aplikacja -> Kopia w chmurze -> „Usuń kopię z chmury”*. Usunięcie kopii nie narusza postępu zapisanego na urządzeniu. Dane Play Games dla tej gry można też usunąć bezpośrednio u Google: https://support.google.com/googleplay/answer/9130646
-* **Automatyczna kopia zapasowa Androida:** zarządzana w ustawieniach systemowych urządzenia (*Ustawienia Androida -> Google -> Kopia zapasowa*) oraz na Dysku Google Użytkownika.
+* **Kopia w chmurze (Play Games):** przycisk „Usuń kopię z chmury” w ustawieniach Aplikacji (sekcja „Kopia w chmurze”). Usunięcie kopii nie narusza postępu zapisanego na urządzeniu. Dane Play Games dla tej gry można też usunąć bezpośrednio u Google: https://support.google.com/googleplay/answer/9130646
+* **Automatyczna kopia zapasowa Androida:** zarządzana w ustawieniach systemu Android (kopia zapasowa konta Google) oraz na Dysku Google Użytkownika.
 
 **Zarządzanie zgodami (dane zewnętrzne):**
-Użytkownik może w każdej chwili cofnąć lub zmienić swoje zgody: *Ustawienia aplikacji -> Konto i aplikacja -> Prywatność i regulamin -> „Zarządzaj”*. Otwiera się ekran „Prywatność i reklamy”:
+Użytkownik może w każdej chwili cofnąć lub zmienić swoje zgody w ustawieniach Aplikacji, w sekcji „Prywatność i regulamin” (przycisk „Zarządzaj”). Otwiera się ekran „Prywatność i reklamy”:
 * **Zgoda na reklamy i analitykę** — przycisk „Zarządzaj zgodami” ponownie otwiera formularz CMP. Przycisk jest widoczny tam, gdzie formularz obowiązuje (sekcja 6).
 * **Zgoda na raporty błędów i wydajności** — wybór „Zgadzam się” albo „Nie zgadzam się” w karcie „Stabilność i wydajność”, zatwierdzany przyciskiem „Zapisz preferencje”.
 Cofnięcie zgody natychmiast zatrzyma przesyłanie odpowiednich danych do partnerów.
 
 **Dane reklamowe (Google):**
-Użytkownik może dodatkowo zresetować swój identyfikator reklamowy w ustawieniach urządzenia:
-* *Ustawienia Androida -> Google -> Reklamy -> Zresetuj identyfikator reklamowy* lub *Usuń identyfikator reklamowy*.
+Użytkownik może dodatkowo:
+* zresetować albo usunąć swój identyfikator reklamowy w ustawieniach systemu Android (ustawienia reklam Google).
 * Aby zarządzać danymi powiązanymi z kontem Google, odwiedź: https://myactivity.google.com/
 
 ### 6. RODO / GDPR (zgoda Użytkownika)
@@ -193,7 +193,7 @@ Ta sekcja uzupełnia pozostałe części polityki dla mieszkańców Stanów Zjed
 
 * **Kategorie danych z ostatnich 12 miesięcy:** identyfikatory (identyfikator reklamowy, identyfikator instalacji Aplikacji, adres IP), informacje o aktywności w Aplikacji (zdarzenia w grze), przybliżona lokalizacja ustalana z adresu IP, dane o urządzeniu oraz identyfikatory transakcji zakupów. Cele i odbiorców opisują sekcje 3, 4 i 7.
 * **Sprzedaż i udostępnianie danych:** Deweloper nie sprzedaje danych osobowych za pieniądze. Wyświetlanie reklam spersonalizowanych przez Google AdMob może być w niektórych stanach uznawane za „sprzedaż” lub „udostępnianie” danych albo za reklamę ukierunkowaną. Deweloper nie zna wieku Użytkowników i świadomie nie sprzedaje ani nie udostępnia danych osób poniżej 16 lat.
-* **Jak zrezygnować:** Aplikacja nie ma osobnego ekranu ani odnośnika „Your Privacy Choices” („Do Not Sell or Share My Personal Information”). Z reklamy ukierunkowanej rezygnuje się w ustawieniach systemu: *Ustawienia Androida -> Google -> Reklamy -> Usuń identyfikator reklamowy*. Android przekazuje wtedy aplikacjom pusty identyfikator, więc Aplikacja nie ma czego przekazać dostawcy reklam. Ustawienie działa we wszystkich aplikacjach na urządzeniu.
+* **Jak zrezygnować:** Aplikacja nie ma osobnego ekranu ani odnośnika „Your Privacy Choices” („Do Not Sell or Share My Personal Information”). Z reklamy ukierunkowanej rezygnuje się w ustawieniach systemu Android, usuwając identyfikator reklamowy (ustawienia reklam Google). Android przekazuje wtedy aplikacjom pusty identyfikator, więc Aplikacja nie ma czego przekazać dostawcy reklam. Ustawienie działa we wszystkich aplikacjach na urządzeniu.
 * **Prawa wynikające z przepisów stanowych:** Zależnie od stanu Użytkownik może mieć prawo do: dostępu do swoich danych, otrzymania ich kopii, sprostowania, usunięcia oraz rezygnacji ze sprzedaży danych, z reklamy ukierunkowanej i z profilowania. Żądanie wystarczy wysłać na adres z sekcji 12. Odpowiedź przychodzi w ciągu 45 dni. Od odmowy można się odwołać, odpowiadając na wiadomość z odmową. Ograniczenie opisane w sekcji 9 (brak serwera i nieznana tożsamość Użytkowników) dotyczy także tych żądań.
 * **Równe traktowanie:** Skorzystanie z tych praw nie wpływa na sposób, w jaki Aplikacja traktuje Użytkownika.
 * **Sygnały automatyczne:** Aplikacja nie jest przeglądarką, więc nie odbiera sygnałów „Do Not Track” ani „Global Privacy Control” i na nie nie reaguje.
