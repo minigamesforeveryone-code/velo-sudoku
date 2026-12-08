@@ -3,7 +3,7 @@
 *Ostatnia aktualizacja: 07.12.2026*
 
 > **Podsumowanie zmian (07.12.2026):**
-> - Sekcja 1: Dodano, kto jest administratorem danych.
+> - Sekcja 1: Dodano, kto jest administratorem danych i w jakim zakresie.
 > - Sekcja 2: Dopisano listę uprawnień Aplikacji. Doprecyzowano, że formularz zgód na reklamy i analitykę dotyczy Użytkowników z EOG, Wielkiej Brytanii i Szwajcarii, a w pozostałych krajach reklamy i analityka działają domyślnie. Opisano, że na Androidzie 12 i starszych przypomnienia są włączone domyślnie, oraz jak je wyłączyć. Dodano krótką informację o bezpieczeństwie danych.
 > - Sekcje 3A i 3B: Opisano rolę Google, reklamy wyświetlane bez zgody oraz to, co dzieje się ze zdarzeniami analitycznymi przed decyzją Użytkownika. Do przykładów danych analitycznych dopisano wybrane ustawienia gry. Dodano odnośnik do informacji Google o wykorzystaniu danych w reklamach, wersję standardu zgód (IAB TCF 2.3 lub nowsza) oraz rolę Google przy płatnościach i kopiach na koncie Google.
 > - Sekcja 3D: Kopia w chmurze obejmuje także motywy, „Dzień bez reklam”, osiągnięcia i nazwę modelu urządzenia. Sprostowano opis zakupów: pakiety narzędzi nie są już sprzedawane za pieniądze, narzędzia kupuje się za monety.
@@ -40,7 +40,9 @@
 ### 1. Wstęp
 Niniejsza polityka prywatności określa zasady przetwarzania i ochrony danych w aplikacji mobilnej **Velo Sudoku** (dalej „Aplikacja”). Opisuje, jakie dane przetwarza Aplikacja, dokąd trafiają i jak je usunąć. O zmianach polityki Deweloper informuje w Aplikacji oraz w podsumowaniu zmian na początku tego dokumentu.
 
-Administratorem danych osobowych w rozumieniu RODO jest **Dariusz Grebowiec Software Development** (dalej „Deweloper”). Kontakt w sprawach danych osobowych: **minigamesforeveryone@gmail.com**.
+Administratorem danych osobowych w rozumieniu RODO jest **Dariusz Grebowiec Software Development** (dalej „Deweloper”) — w takim zakresie, w jakim decyduje, z jakich usług korzysta Aplikacja i w jakim celu (reklamy, analityka, raporty o błędach). Deweloper nie prowadzi własnego serwera ani bazy danych Użytkowników: dane zbierają i przechowują usługi Google opisane w sekcji 3. Deweloper widzi wyłącznie statystyki korzystania z Aplikacji i raporty o błędach, powiązane z losowym identyfikatorem instalacji, a nie z imieniem, nazwiskiem czy adresem e-mail. W zakresie reklam, płatności i zapisu w chmurze Google jest odrębnym administratorem.
+
+Kontakt w sprawach danych osobowych: **minigamesforeveryone@gmail.com**.
 <!-- TODO przed publikacją: dopisać adres siedziby administratora -->
 
 

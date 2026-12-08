@@ -3,7 +3,7 @@
 *Last updated: December 7, 2026*
 
 > **Summary of changes (December 7, 2026):**
-> - Section 1: Added who the data controller is.
+> - Section 1: Added who the data controller is and to what extent.
 > - Section 2: Added the list of App permissions. Clarified that the ad and analytics consent form applies to Users in the EEA, the United Kingdom and Switzerland, and that in other countries ads and analytics run by default. Described that on Android 12 and earlier reminders are on by default, and how to turn them off. Added a short note on data security.
 > - Sections 3A and 3B: Described Google's role, the ads shown without consent, and what happens to analytics events before the User decides. Added selected game settings to the examples of analytics data. Added a link to Google's information on how it uses data in advertising, the version of the consent standard (IAB TCF 2.3 or later), and Google's role in payments and in copies on the Google account.
 > - Section 3D: The cloud copy now also includes themes, the "Ad-free day", achievements and the model name of the device. Corrected the description of purchases: tool packs are no longer sold for money; tools are bought with coins.
@@ -40,7 +40,9 @@
 ### 1. Introduction
 This privacy policy explains how data is processed and protected in the **Velo Sudoku** mobile application (hereinafter "App"). It describes what data the App processes, where it goes, and how to delete it. The Developer announces changes to this policy in the App and in the summary of changes at the top of this document.
 
-The data controller within the meaning of the GDPR is **Dariusz Grebowiec Software Development** (hereinafter "Developer"). Contact for personal data matters: **minigamesforeveryone@gmail.com**.
+The data controller within the meaning of the GDPR is **Dariusz Grebowiec Software Development** (hereinafter "Developer"), to the extent that the Developer decides which services the App uses and for what purpose (ads, analytics, crash reports). The Developer does not run its own server or a database of Users: the data is collected and stored by the Google services described in Section 3. The Developer sees only App usage statistics and crash reports, linked to a random installation identifier, not to a name or an email address. For ads, payments and cloud save, Google is a separate controller.
+
+Contact for personal data matters: **minigamesforeveryone@gmail.com**.
 <!-- TODO before publishing: add the controller's registered address -->
 
 
