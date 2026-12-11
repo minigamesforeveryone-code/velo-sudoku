@@ -1,8 +1,8 @@
 # Regulamin (Terms & Conditions)
 
-**Data ostatniej aktualizacji:** 07.12.2026
+**Data ostatniej aktualizacji:** 11.12.2026
 
-> **Podsumowanie zmian (07.12.2026):**
+> **Podsumowanie zmian (11.12.2026):**
 > - Sekcja 1: Dopisano adres Usługodawcy oraz to, jak dochodzi do zawarcia i rozwiązania umowy, wymagania techniczne oraz warunek wieku (13 lat; osoby młodsze, niż wymaga tego prawo ich kraju — za zgodą rodzica lub opiekuna).
 > - Sekcja 2: Dopisano zakaz dostarczania treści bezprawnych i korzystania z Aplikacji niezgodnie z prawem.
 > - Sekcja 3: Uaktualniono listę zakupów. Za pieniądze dostępne są „Usuń reklamy” i worki monet; narzędzia, motywy i „Dzień bez reklam” kupuje się za monety. Opisano „Dzień bez reklam” (każdy dzień to 24 godziny, bez automatycznego odnawiania) i to, że reklamy z nagrodą pozostają dostępne. Dopisano, że monety nie tracą ważności oraz że zasady zwrotów nie ograniczają ustawowych uprawnień konsumenta.

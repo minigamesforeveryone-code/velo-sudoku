@@ -1,8 +1,8 @@
 ## Polityka prywatności aplikacji Velo Sudoku
 
-*Ostatnia aktualizacja: 07.12.2026*
+*Ostatnia aktualizacja: 11.12.2026*
 
-> **Podsumowanie zmian (07.12.2026):**
+> **Podsumowanie zmian (11.12.2026):**
 > - Sekcja 1: Dodano, kto jest administratorem danych i w jakim zakresie, oraz jego adres.
 > - Sekcja 2: Dopisano listę uprawnień Aplikacji, także tych dodawanych przez biblioteki Google. Doprecyzowano, że formularz zgód na reklamy i analitykę dotyczy Użytkowników z EOG, Wielkiej Brytanii i Szwajcarii, a w pozostałych krajach reklamy i analityka działają domyślnie. Opisano, że na Androidzie 12 i starszych przypomnienia są włączone domyślnie, oraz jak je wyłączyć. Dodano krótką informację o bezpieczeństwie danych.
 > - Sekcje 3A i 3B: Opisano rolę Google, reklamy wyświetlane bez zgody oraz to, co dzieje się ze zdarzeniami analitycznymi przed decyzją Użytkownika. Do przykładów danych analitycznych dopisano wybrane ustawienia gry. Dodano odnośnik do informacji Google o wykorzystaniu danych w reklamach, wersję standardu zgód (IAB TCF 2.3 lub nowsza) oraz rolę Google przy płatnościach i kopiach na koncie Google.

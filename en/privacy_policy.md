@@ -1,8 +1,8 @@
 ## Privacy Policy for Velo Sudoku
 
-*Last updated: December 7, 2026*
+*Last updated: December 11, 2026*
 
-> **Summary of changes (December 7, 2026):**
+> **Summary of changes (December 11, 2026):**
 > - Section 1: Added who the data controller is, to what extent, and the controller's address.
 > - Section 2: Added the list of App permissions, including those added by Google's libraries. Clarified that the ad and analytics consent form applies to Users in the EEA, the United Kingdom and Switzerland, and that in other countries ads and analytics run by default. Described that on Android 12 and earlier reminders are on by default, and how to turn them off. Added a short note on data security.
 > - Sections 3A and 3B: Described Google's role, the ads shown without consent, and what happens to analytics events before the User decides. Added selected game settings to the examples of analytics data. Added a link to Google's information on how it uses data in advertising, the version of the consent standard (IAB TCF 2.3 or later), and Google's role in payments and in copies on the Google account.

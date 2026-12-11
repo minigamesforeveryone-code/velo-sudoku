@@ -1,8 +1,8 @@
 # Terms & Conditions 
 
-**Last updated:** December 7, 2026
+**Last updated:** December 11, 2026
 
-> **Summary of changes (December 7, 2026):**
+> **Summary of changes (December 11, 2026):**
 > - Section 1: Added the Service Provider's address and how the contract is concluded and ended, the technical requirements, and the age condition (13; people younger than the law of their country requires need a parent's or guardian's consent).
 > - Section 2: Added a ban on providing unlawful content and on using the Application unlawfully.
 > - Section 3: Updated the list of purchases. "Remove Ads" and bags of coins are sold for money; tools, themes and the "Ad-free day" are bought with coins. Described the "Ad-free day" (each day is 24 hours, with no automatic renewal) and that rewarded ads stay available. Added that coins do not expire. Aligned the refund wording with the Polish version and added that it does not limit a consumer's statutory rights.
