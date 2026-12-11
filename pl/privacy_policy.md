@@ -6,9 +6,11 @@
 > - Sekcja 1: Dodano, kto jest administratorem danych i w jakim zakresie, oraz jego adres.
 > - Sekcja 2: Dopisano listę uprawnień Aplikacji, także tych dodawanych przez biblioteki Google. Doprecyzowano, że formularz zgód na reklamy i analitykę dotyczy Użytkowników z EOG, Wielkiej Brytanii i Szwajcarii, a w pozostałych krajach reklamy i analityka działają domyślnie. Opisano, że na Androidzie 12 i starszych przypomnienia są włączone domyślnie, oraz jak je wyłączyć. Dodano krótką informację o bezpieczeństwie danych.
 > - Sekcje 3A i 3B: Opisano rolę Google, reklamy wyświetlane bez zgody oraz to, co dzieje się ze zdarzeniami analitycznymi przed decyzją Użytkownika. Do przykładów danych analitycznych dopisano wybrane ustawienia gry. Dodano odnośnik do informacji Google o wykorzystaniu danych w reklamach, wersję standardu zgód (IAB TCF 2.3 lub nowsza) oraz rolę Google przy płatnościach i kopiach na koncie Google.
+> - Sekcja 3A: Dodano partnerów reklamowych, którzy za pośrednictwem AdMob mogą dostarczać reklamy.
 > - Sekcja 3D: Kopia w chmurze obejmuje także motywy, „Dzień bez reklam”, osiągnięcia, nazwę modelu urządzenia, rozwiązane plansze w statystykach, informacje o obejrzanych komunikatach i odebranych jednorazowych bonusach. Sprostowano opis zakupów: pakiety narzędzi nie są już sprzedawane za pieniądze, narzędzia kupuje się za monety.
 > - Sekcja 6: Formularz zgód na reklamy i analitykę pojawia się po krótkim wprowadzeniu do gry, nie przy pierwszym uruchomieniu. Sprostowano opis zależności między zgodami: analityka i reklamy zależą od tej samej zgody na przechowywanie informacji na urządzeniu.
 > - Nowe sekcje 7–11: podstawy prawne, okresy przechowywania i skutki odmowy zgód, przekazywanie danych poza EOG, prawa Użytkownika (w tym sposób żądania usunięcia danych analitycznych i raportów błędów) oraz skarga do organu nadzorczego, dzieci, informacje dla Użytkowników z USA (prawa stanowe i sposób rezygnacji z reklamy ukierunkowanej). Kontakt to teraz sekcja 12.
+> - Sekcja 11: Opisano formularz rezygnacji ze sprzedaży i udostępniania danych dostępny w ustawieniach Aplikacji dla mieszkańców części stanów USA.
 > - Cały dokument: zamiast pełnych ścieżek podano, w której części ustawień Aplikacji albo systemu Android znajduje się dana opcja. Dopisano, jak Deweloper informuje o zmianach polityki.
 
 > **Podsumowanie zmian (10.10.2026):**
@@ -65,6 +67,7 @@ Aplikacja korzysta z opisanych niżej usług podmiotów trzecich. Deweloper nie 
 **A. Google AdMob (Reklamy)**
 Dostawca reklam. Może wykorzystywać identyfikatory urządzenia do personalizacji reklam. W zakresie reklam Google działa jako odrębny administrator danych. Jak Google wykorzystuje dane w swoich produktach reklamowych, opisuje strona https://business.safety.google/privacy/
 * **Zgoda (EOG, Wielka Brytania i Szwajcaria):** Reklamy spersonalizowane są wyświetlane tylko po wyrażeniu zgody w oknie CMP (Consent Management Platform) zgodnym ze standardem IAB TCF (w wersji 2.3 lub nowszej). Gdy Użytkownik zgodzi się wyłącznie na przechowywanie informacji na urządzeniu (cel 1 TCF), reklamy są niespersonalizowane. Bez tej zgody mogą być wyświetlane tylko reklamy ograniczone, bez personalizacji.
+* **Partnerzy reklamowi:** Za pośrednictwem AdMob reklamy mogą dostarczać także inni partnerzy reklamowi współpracujący z Google. Ich pełna lista jest w formularzu CMP. Każdy z nich jest odrębnym administratorem danych. U Użytkowników z EOG, Wielkiej Brytanii i Szwajcarii przetwarza dane tylko na podstawie zgody albo uzasadnionego interesu, wobec którego Użytkownik może w tym samym formularzu zgłosić sprzeciw.
 * Polityka prywatności Google: https://policies.google.com/privacy
 
 **B. Google Firebase (Analityka, Stabilność i Wydajność)**
@@ -121,7 +124,7 @@ Użytkownik może usunąć swoje dane na kilka sposobów.
 
 **Zarządzanie zgodami (dane zewnętrzne):**
 Użytkownik może w każdej chwili cofnąć lub zmienić swoje zgody w ustawieniach Aplikacji, w sekcji „Prywatność i regulamin” (przycisk „Zarządzaj”). Otwiera się ekran „Prywatność i reklamy”:
-* **Zgoda na reklamy i analitykę** — przycisk „Zarządzaj zgodami” ponownie otwiera formularz CMP. Przycisk jest widoczny tam, gdzie formularz obowiązuje (sekcja 6).
+* **Zgoda na reklamy i analitykę** — przycisk „Zarządzaj zgodami” ponownie otwiera formularz CMP. Przycisk jest widoczny tam, gdzie formularz obowiązuje (sekcje 6 i 11).
 * **Zgoda na raporty błędów i wydajności** — wybór „Zgadzam się” albo „Nie zgadzam się” w karcie „Stabilność i wydajność”, zatwierdzany przyciskiem „Zapisz preferencje”.
 Cofnięcie zgody natychmiast zatrzyma przesyłanie odpowiednich danych do partnerów.
 
@@ -151,7 +154,7 @@ Jeśli Użytkownik z EOG, Wielkiej Brytanii lub Szwajcarii nie wyrazi zgody:
 * Do Google Firebase i AdMob nie trafiają identyfikatory urządzenia ani dane służące do personalizacji reklam. Reklamy ograniczone (sekcja 3A) wymagają jedynie przesłania danych technicznych żądania reklamy, w tym adresu IP.
 * Google Firebase może jedynie wysyłać zanonimizowane cookieless pings w ramach Consent Mode v2, które nie zawierają danych umożliwiających identyfikację użytkownika.
 
-**Poza EOG, Wielką Brytanią i Szwajcarią** formularz CMP nie jest wyświetlany, chyba że wymaga tego lokalne prawo. Analityka i reklamy, także spersonalizowane, działają wtedy domyślnie. Personalizację reklam można ograniczyć w ustawieniach Androida (sekcja 5). Raporty błędów i wydajności w każdym kraju pozostają wyłączone, dopóki Użytkownik nie włączy ich w formularzu powitalnym lub w Ustawieniach.
+**Poza EOG, Wielką Brytanią i Szwajcarią** formularz CMP nie jest wyświetlany, chyba że wymaga tego lokalne prawo (mieszkańcy części stanów USA mogą sami otworzyć formularz rezygnacji — sekcja 11). Analityka i reklamy, także spersonalizowane, działają wtedy domyślnie. Personalizację reklam można ograniczyć w ustawieniach Androida (sekcja 5). Raporty błędów i wydajności w każdym kraju pozostają wyłączone, dopóki Użytkownik nie włączy ich w formularzu powitalnym lub w Ustawieniach.
 
 ### 7. Podstawy prawne i okresy przechowywania
 Tabela pokazuje, w jakim celu, na jakiej podstawie i jak długo przetwarzane są dane.
@@ -159,7 +162,7 @@ Tabela pokazuje, w jakim celu, na jakiej podstawie i jak długo przetwarzane są
 | Cel | Dane | Podstawa prawna (RODO) | Okres przechowywania |
 |---|---|---|---|
 | Działanie gry, zapis postępu, obsługa zakupów | postęp, ustawienia, monety, identyfikatory transakcji — na urządzeniu i w kopiach na koncie Google Użytkownika | art. 6 ust. 1 lit. b — wykonanie umowy (Regulamin) | do usunięcia przez Użytkownika (sekcja 5) |
-| Reklamy spersonalizowane i niespersonalizowane (Google AdMob) | identyfikator reklamowy, dane o urządzeniu, adres IP | art. 6 ust. 1 lit. a — zgoda z formularza CMP | według zasad Google, który jest odrębnym administratorem |
+| Reklamy spersonalizowane i niespersonalizowane (Google AdMob) | identyfikator reklamowy, dane o urządzeniu, adres IP | art. 6 ust. 1 lit. a — zgoda z formularza CMP | według zasad Google i partnerów reklamowych, którzy są odrębnymi administratorami |
 | Reklamy ograniczone, wyświetlane bez zgody | dane techniczne żądania reklamy, adres IP | art. 6 ust. 1 lit. f — uzasadniony interes: finansowanie bezpłatnej gry | według zasad Google |
 | Analityka (Firebase Analytics) | identyfikator instalacji Aplikacji, zdarzenia w grze, przybliżona lokalizacja ustalana z adresu IP | art. 6 ust. 1 lit. a — zgoda z formularza CMP | dane powiązane z identyfikatorem: do 14 miesięcy; zbiorcze statystyki bez identyfikatorów — bez ograniczenia |
 | Pomiar bez identyfikatorów (cookieless pings) | zdarzenia bez identyfikatorów urządzenia | art. 6 ust. 1 lit. f — uzasadniony interes: zbiorcza wiedza o liczbie uruchomień | tylko zbiorcze statystyki |
@@ -189,11 +192,11 @@ Użytkownik ma prawo: dostępu do swoich danych, ich sprostowania, usunięcia, o
 Aplikacja jest przeznaczona dla ogółu odbiorców i nie jest kierowana do dzieci poniżej 13 lat. Aplikacja nie pyta o wiek i nie otrzymuje informacji o wieku Użytkownika. Deweloper nie zbiera świadomie danych dzieci. Jeżeli w kraju Użytkownika zgodę na przetwarzanie danych może wyrazić dopiero osoba starsza (w Polsce — 16 lat), o zgodach opisanych w tej polityce powinien decydować rodzic lub opiekun. Rodzic lub opiekun, który uważa, że dziecko korzysta z Aplikacji bez jego wiedzy, może napisać na adres z sekcji 12.
 
 ### 11. Informacje dla Użytkowników z USA
-Ta sekcja uzupełnia pozostałe części polityki dla mieszkańców Stanów Zjednoczonych. W USA formularz zgód na reklamy i analitykę nie jest wyświetlany; reklamy i analityka działają domyślnie (sekcja 6).
+Ta sekcja uzupełnia pozostałe części polityki dla mieszkańców Stanów Zjednoczonych. W USA formularz zgód na reklamy i analitykę nie wyświetla się sam; reklamy i analityka działają domyślnie (sekcja 6).
 
 * **Kategorie danych z ostatnich 12 miesięcy:** identyfikatory (identyfikator reklamowy, identyfikator instalacji Aplikacji, adres IP), informacje o aktywności w Aplikacji (zdarzenia w grze), przybliżona lokalizacja ustalana z adresu IP, dane o urządzeniu oraz identyfikatory transakcji zakupów. Cele i odbiorców opisują sekcje 3, 4 i 7.
-* **Sprzedaż i udostępnianie danych:** Deweloper nie sprzedaje danych osobowych za pieniądze. Wyświetlanie reklam spersonalizowanych przez Google AdMob może być w niektórych stanach uznawane za „sprzedaż” lub „udostępnianie” danych albo za reklamę ukierunkowaną. Deweloper nie zna wieku Użytkowników i świadomie nie sprzedaje ani nie udostępnia danych osób poniżej 16 lat.
-* **Jak zrezygnować:** Aplikacja nie ma osobnego ekranu ani odnośnika „Your Privacy Choices” („Do Not Sell or Share My Personal Information”). Z reklamy ukierunkowanej rezygnuje się w ustawieniach systemu Android, usuwając identyfikator reklamowy (ustawienia reklam Google). Android przekazuje wtedy aplikacjom pusty identyfikator, więc Aplikacja nie ma czego przekazać dostawcy reklam. Ustawienie działa we wszystkich aplikacjach na urządzeniu.
+* **Sprzedaż i udostępnianie danych:** Deweloper nie sprzedaje danych osobowych za pieniądze. Wyświetlanie reklam spersonalizowanych przez Google AdMob i jego partnerów reklamowych (sekcja 3A) może być w niektórych stanach uznawane za „sprzedaż” lub „udostępnianie” danych albo za reklamę ukierunkowaną. Deweloper nie zna wieku Użytkowników i świadomie nie sprzedaje ani nie udostępnia danych osób poniżej 16 lat.
+* **Jak zrezygnować:** Mieszkańcy stanów, których przepisy to przewidują, mogą w ustawieniach Aplikacji, w sekcji „Prywatność i regulamin” (przycisk „Zarządzaj”, potem „Zarządzaj zgodami”), otworzyć formularz Google i zrezygnować ze sprzedaży i udostępniania swoich danych do reklamy ukierunkowanej. Po rezygnacji AdMob wyświetla reklamy przy ograniczonym przetwarzaniu danych. Niezależnie od stanu z reklamy ukierunkowanej można też zrezygnować w ustawieniach systemu Android, usuwając identyfikator reklamowy (ustawienia reklam Google). Android przekazuje wtedy aplikacjom pusty identyfikator, a ustawienie działa we wszystkich aplikacjach na urządzeniu.
 * **Prawa wynikające z przepisów stanowych:** Zależnie od stanu Użytkownik może mieć prawo do: dostępu do swoich danych, otrzymania ich kopii, sprostowania, usunięcia oraz rezygnacji ze sprzedaży danych, z reklamy ukierunkowanej i z profilowania. Żądanie wystarczy wysłać na adres z sekcji 12. Odpowiedź przychodzi w ciągu 45 dni. Od odmowy można się odwołać, odpowiadając na wiadomość z odmową. Ograniczenie opisane w sekcji 9 (brak serwera i nieznana tożsamość Użytkowników) dotyczy także tych żądań.
 * **Równe traktowanie:** Skorzystanie z tych praw nie wpływa na sposób, w jaki Aplikacja traktuje Użytkownika.
 * **Sygnały automatyczne:** Aplikacja nie jest przeglądarką, więc nie odbiera sygnałów „Do Not Track” ani „Global Privacy Control” i na nie nie reaguje.
