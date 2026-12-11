@@ -3,10 +3,10 @@
 *Last updated: December 7, 2026*
 
 > **Summary of changes (December 7, 2026):**
-> - Section 1: Added who the data controller is and to what extent.
-> - Section 2: Added the list of App permissions. Clarified that the ad and analytics consent form applies to Users in the EEA, the United Kingdom and Switzerland, and that in other countries ads and analytics run by default. Described that on Android 12 and earlier reminders are on by default, and how to turn them off. Added a short note on data security.
+> - Section 1: Added who the data controller is, to what extent, and the controller's address.
+> - Section 2: Added the list of App permissions, including those added by Google's libraries. Clarified that the ad and analytics consent form applies to Users in the EEA, the United Kingdom and Switzerland, and that in other countries ads and analytics run by default. Described that on Android 12 and earlier reminders are on by default, and how to turn them off. Added a short note on data security.
 > - Sections 3A and 3B: Described Google's role, the ads shown without consent, and what happens to analytics events before the User decides. Added selected game settings to the examples of analytics data. Added a link to Google's information on how it uses data in advertising, the version of the consent standard (IAB TCF 2.3 or later), and Google's role in payments and in copies on the Google account.
-> - Section 3D: The cloud copy now also includes themes, the "Ad-free day", achievements and the model name of the device. Corrected the description of purchases: tool packs are no longer sold for money; tools are bought with coins.
+> - Section 3D: The cloud copy now also includes themes, the "Ad-free day", achievements, the model name of the device, the solved puzzles in the statistics, and which messages have been seen and one-time bonuses claimed. Corrected the description of purchases: tool packs are no longer sold for money; tools are bought with coins.
 > - Section 6: The ad and analytics consent form appears after a short introduction to the game, not on first launch. Corrected how the consents relate: analytics and ads depend on the same consent to store information on the device.
 > - New sections 7–11: legal bases, retention periods and what refusing consent means, transfers outside the EEA, User rights (including how to request deletion of analytics data and crash reports) and complaints to a supervisory authority, children, and information for Users in the United States (state-law rights and how to opt out of targeted advertising). Contact is now section 12.
 > - Whole document: instead of full menu paths, the policy now says which part of the App settings or the Android system settings holds each option. Added how the Developer announces changes to this policy.
@@ -40,10 +40,10 @@
 ### 1. Introduction
 This privacy policy explains how data is processed and protected in the **Velo Sudoku** mobile application (hereinafter "App"). It describes what data the App processes, where it goes, and how to delete it. The Developer announces changes to this policy in the App and in the summary of changes at the top of this document.
 
-The data controller within the meaning of the GDPR is **Dariusz Grebowiec Software Development** (hereinafter "Developer"), to the extent that the Developer decides which services the App uses and for what purpose (ads, analytics, crash reports). The Developer does not run its own server or a database of Users: the data is collected and stored by the Google services described in Section 3. The Developer sees only App usage statistics and crash reports, linked to a random installation identifier, not to a name or an email address. For ads, payments and cloud save, Google is a separate controller.
+The data controller within the meaning of the GDPR is **Dariusz Grębowiec Software Development** (hereinafter "Developer"), to the extent that the Developer decides which services the App uses and for what purpose (ads, analytics, crash reports). The Developer does not run its own server or a database of Users: the data is collected and stored by the Google services described in Section 3. The Developer sees only App usage statistics and crash reports, linked to a random installation identifier, not to a name or an email address. For ads, payments and cloud save, Google is a separate controller.
 
 Contact for personal data matters: **minigamesforeveryone@gmail.com**.
-<!-- TODO before publishing: add the controller's registered address -->
+Controller's address: ul. Sokratesa 13a lok. 32, 01-909 Warszawa, Poland. Tax ID (NIP) 8672129750, REGON 364794989.
 
 
 ### 2. Data, Permissions and No Backend
@@ -57,7 +57,7 @@ The App processes data in the following ways:
   * **Android 13 and later:** reminders require the User's consent — the system permission and a switch inside the App.
   * **Android 12 and earlier:** the system does not ask for this permission. The App turns reminders on by itself once, provided the App's notifications are not blocked in the system settings and the User has not made a choice about reminders before.
   * **Turning them off:** at any time — in the App settings (the "Enable notifications" toggle) or in the Android system settings. Once turned off, the App does not turn reminders back on by itself.
-* **App permissions:** internet access and network state (ads, purchases, cloud save, analytics), Google Play purchases, the advertising ID (ads), vibration (touch feedback) and notifications (reminders). The App does not ask for access to location, contacts, the camera, the microphone or the User's files.
+* **App permissions:** internet access and network state (ads, purchases, cloud save, analytics), Google Play purchases, the advertising ID (ads), vibration (touch feedback) and notifications (reminders). Google's libraries add technical permissions: background work (scheduled tasks such as reminders and cloud save), the install source from Google Play (analytics), and access to Android's advertising interfaces — the advertising ID, ad measurement and interest topics (Google AdMob ads, section 3A). The App does not ask for access to location, contacts, the camera, the microphone or the User's files.
 
 ### 3. Third-Party Partners and Data Sharing
 The App uses the third-party services described below. The Developer has no direct access to the data these services collect. For payments (C), cloud save (D) and Android's automatic app backup, data goes to the User's Google account and Google processes it as a separate controller, under its own privacy policy (link in item A).
@@ -93,7 +93,7 @@ The App uses Google Play services for in-app purchases. The Developer does not h
 Once the game is connected to Google Play Games, the User's progress is additionally saved to their Play Games profile ("Saved Games"), inside Google's infrastructure and linked to their Google account. This keeps progress available when changing phones or reinstalling the game.
 
 * **Connecting is optional:** The App never forces sign-in. Silent sign-in happens only if the User has previously enabled automatic sign-in for games in their Google Play Games settings. Otherwise no data is sent until the User taps "Connect" in the App settings (the "Cloud backup" section).
-* **Scope of copied data:** game statistics, best streak, streak freezes, in-game resources (tool stocks and coin counters: coins earned, purchased and spent), daily puzzle medals (awarded weekly), achievements, challenge progress (completed daily, weekly and monthly puzzles together with the make-up state), unlocked themes, an active "Ad-free day", as well as game settings and notification preferences, the crash- and performance-reporting consent, and the accepted version of the legal documents. The copy also contains the model name of the device it was saved from and the App version number.
+* **Scope of copied data:** game statistics (results together with the solved puzzles), best streak, streak freezes, in-game resources (tool stocks and coin counters: coins earned, purchased and spent), daily puzzle medals (awarded weekly), achievements, challenge progress (completed daily, weekly and monthly puzzles together with the make-up state), unlocked themes, an active "Ad-free day", as well as game settings and notification preferences, the crash- and performance-reporting consent, the accepted version of the legal documents, which messages and tips the User has already seen, and which one-time bonuses have been claimed. The copy also contains the model name of the device it was saved from and the App version number.
 * **Purchases in the copy:** The copy contains Google Play purchase transaction IDs (purchase tokens) and the number of coins from each purchase. They ensure that the same purchase is neither credited twice nor lost when copies from several devices are merged. The contents of consumable purchases (coin bags and, in older versions of the App, tool packs) and whatever the User bought with coins are restored from this copy. One-time purchases such as "Remove Ads" are restored by the Google Play Store. Card and payment details are not part of the copy.
 * **Advertising consents (CMP/TCF) are not copied.** They stay on the device, so the User makes that choice again on a new phone.
 * **Data received from Play Games:** the player ID and the Play Games display name. These are used solely to show which profile the game is connected to. The Developer still has no backend server, no access to the User's Google account, and no way to read these copies outside the device.
@@ -140,12 +140,12 @@ The App uses **two separate consent collection mechanisms:**
    * The User decides on consent to **storing information on the device** (TCF Purpose 1), which **analytics** and ads depend on, and on **ad personalization**.
    * Analytics (`analytics_storage`) requires consent to Purpose 1. The advertising signals require consent for Google as a vendor plus: `ad_storage` — Purpose 1, `ad_user_data` — Purposes 1 and 7, `ad_personalization` — Purposes 3 and 4. The User can therefore agree to analytics and refuse ad personalization.
    * The App treats no answer, a read error or no connection as a refusal.
-   * The CMP form can be reopened with the "Manage Consent" button (path in section 5).
+   * The CMP form can be reopened with the "Manage Consent" button (section 5).
 
 2. **Introductory Form (Crash reports and performance):**
    * Displayed on first launch, separately from the CMP.
    * The User decides whether to enable **Firebase Crashlytics** (crash reports) and **Firebase Performance** (performance data).
-   * This decision can be changed at any time in the "Stability & Performance" card (path in section 5).
+   * This decision can be changed at any time in the "Stability & Performance" card (section 5).
 
 If a User in the EEA, the United Kingdom or Switzerland does not give consent:
 * No device identifiers and no data used for ad personalization are sent to Google Firebase or AdMob. Limited ads (section 3A) only require sending the technical data of the ad request, including the IP address.

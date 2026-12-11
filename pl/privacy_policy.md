@@ -3,10 +3,10 @@
 *Ostatnia aktualizacja: 07.12.2026*
 
 > **Podsumowanie zmian (07.12.2026):**
-> - Sekcja 1: Dodano, kto jest administratorem danych i w jakim zakresie.
-> - Sekcja 2: Dopisano listę uprawnień Aplikacji. Doprecyzowano, że formularz zgód na reklamy i analitykę dotyczy Użytkowników z EOG, Wielkiej Brytanii i Szwajcarii, a w pozostałych krajach reklamy i analityka działają domyślnie. Opisano, że na Androidzie 12 i starszych przypomnienia są włączone domyślnie, oraz jak je wyłączyć. Dodano krótką informację o bezpieczeństwie danych.
+> - Sekcja 1: Dodano, kto jest administratorem danych i w jakim zakresie, oraz jego adres.
+> - Sekcja 2: Dopisano listę uprawnień Aplikacji, także tych dodawanych przez biblioteki Google. Doprecyzowano, że formularz zgód na reklamy i analitykę dotyczy Użytkowników z EOG, Wielkiej Brytanii i Szwajcarii, a w pozostałych krajach reklamy i analityka działają domyślnie. Opisano, że na Androidzie 12 i starszych przypomnienia są włączone domyślnie, oraz jak je wyłączyć. Dodano krótką informację o bezpieczeństwie danych.
 > - Sekcje 3A i 3B: Opisano rolę Google, reklamy wyświetlane bez zgody oraz to, co dzieje się ze zdarzeniami analitycznymi przed decyzją Użytkownika. Do przykładów danych analitycznych dopisano wybrane ustawienia gry. Dodano odnośnik do informacji Google o wykorzystaniu danych w reklamach, wersję standardu zgód (IAB TCF 2.3 lub nowsza) oraz rolę Google przy płatnościach i kopiach na koncie Google.
-> - Sekcja 3D: Kopia w chmurze obejmuje także motywy, „Dzień bez reklam”, osiągnięcia i nazwę modelu urządzenia. Sprostowano opis zakupów: pakiety narzędzi nie są już sprzedawane za pieniądze, narzędzia kupuje się za monety.
+> - Sekcja 3D: Kopia w chmurze obejmuje także motywy, „Dzień bez reklam”, osiągnięcia, nazwę modelu urządzenia, rozwiązane plansze w statystykach, informacje o obejrzanych komunikatach i odebranych jednorazowych bonusach. Sprostowano opis zakupów: pakiety narzędzi nie są już sprzedawane za pieniądze, narzędzia kupuje się za monety.
 > - Sekcja 6: Formularz zgód na reklamy i analitykę pojawia się po krótkim wprowadzeniu do gry, nie przy pierwszym uruchomieniu. Sprostowano opis zależności między zgodami: analityka i reklamy zależą od tej samej zgody na przechowywanie informacji na urządzeniu.
 > - Nowe sekcje 7–11: podstawy prawne, okresy przechowywania i skutki odmowy zgód, przekazywanie danych poza EOG, prawa Użytkownika (w tym sposób żądania usunięcia danych analitycznych i raportów błędów) oraz skarga do organu nadzorczego, dzieci, informacje dla Użytkowników z USA (prawa stanowe i sposób rezygnacji z reklamy ukierunkowanej). Kontakt to teraz sekcja 12.
 > - Cały dokument: zamiast pełnych ścieżek podano, w której części ustawień Aplikacji albo systemu Android znajduje się dana opcja. Dopisano, jak Deweloper informuje o zmianach polityki.
@@ -40,10 +40,10 @@
 ### 1. Wstęp
 Niniejsza polityka prywatności określa zasady przetwarzania i ochrony danych w aplikacji mobilnej **Velo Sudoku** (dalej „Aplikacja”). Opisuje, jakie dane przetwarza Aplikacja, dokąd trafiają i jak je usunąć. O zmianach polityki Deweloper informuje w Aplikacji oraz w podsumowaniu zmian na początku tego dokumentu.
 
-Administratorem danych osobowych w rozumieniu RODO jest **Dariusz Grebowiec Software Development** (dalej „Deweloper”) — w takim zakresie, w jakim decyduje, z jakich usług korzysta Aplikacja i w jakim celu (reklamy, analityka, raporty o błędach). Deweloper nie prowadzi własnego serwera ani bazy danych Użytkowników: dane zbierają i przechowują usługi Google opisane w sekcji 3. Deweloper widzi wyłącznie statystyki korzystania z Aplikacji i raporty o błędach, powiązane z losowym identyfikatorem instalacji, a nie z imieniem, nazwiskiem czy adresem e-mail. W zakresie reklam, płatności i zapisu w chmurze Google jest odrębnym administratorem.
+Administratorem danych osobowych w rozumieniu RODO jest **Dariusz Grębowiec Software Development** (dalej „Deweloper”) — w takim zakresie, w jakim decyduje, z jakich usług korzysta Aplikacja i w jakim celu (reklamy, analityka, raporty o błędach). Deweloper nie prowadzi własnego serwera ani bazy danych Użytkowników: dane zbierają i przechowują usługi Google opisane w sekcji 3. Deweloper widzi wyłącznie statystyki korzystania z Aplikacji i raporty o błędach, powiązane z losowym identyfikatorem instalacji, a nie z imieniem, nazwiskiem czy adresem e-mail. W zakresie reklam, płatności i zapisu w chmurze Google jest odrębnym administratorem.
 
 Kontakt w sprawach danych osobowych: **minigamesforeveryone@gmail.com**.
-<!-- TODO przed publikacją: dopisać adres siedziby administratora -->
+Adres administratora: ul. Sokratesa 13a lok. 32, 01-909 Warszawa, Polska. NIP 8672129750, REGON 364794989.
 
 
 ### 2. Dane, uprawnienia i brak backendu
@@ -57,7 +57,7 @@ Aplikacja przetwarza dane w następujący sposób:
   * **Android 13 i nowsze:** przypomnienia wymagają zgody Użytkownika — uprawnienia systemowego oraz przełącznika w Aplikacji.
   * **Android 12 i starsze:** system nie pyta o to uprawnienie. Aplikacja jednorazowo włącza przypomnienia sama, o ile powiadomienia Aplikacji nie są zablokowane w ustawieniach systemu, a Użytkownik nie podjął wcześniej decyzji w sprawie przypomnień.
   * **Wyłączenie:** w każdej chwili — w ustawieniach Aplikacji (przełącznik „Włącz powiadomienia”) albo w ustawieniach systemu Android. Po wyłączeniu Aplikacja nie włącza przypomnień ponownie sama.
-* **Uprawnienia Aplikacji:** dostęp do internetu i informacja o stanie sieci (reklamy, zakupy, kopia w chmurze, analityka), zakupy w Google Play, identyfikator reklamowy (reklamy), wibracje (reakcja na dotyk) oraz powiadomienia (przypomnienia). Aplikacja nie prosi o dostęp do lokalizacji, kontaktów, aparatu, mikrofonu ani plików Użytkownika.
+* **Uprawnienia Aplikacji:** dostęp do internetu i informacja o stanie sieci (reklamy, zakupy, kopia w chmurze, analityka), zakupy w Google Play, identyfikator reklamowy (reklamy), wibracje (reakcja na dotyk) oraz powiadomienia (przypomnienia). Biblioteki Google dodają uprawnienia techniczne: praca w tle (zaplanowane zadania, np. przypomnienia i kopia w chmurze), informacja o źródle instalacji z Google Play (analityka) oraz dostęp do interfejsów reklamowych Androida — identyfikatora reklamowego, pomiaru skuteczności reklam i tematów zainteresowań (reklamy Google AdMob, sekcja 3A). Aplikacja nie prosi o dostęp do lokalizacji, kontaktów, aparatu, mikrofonu ani plików Użytkownika.
 
 ### 3. Partnerzy zewnętrzni i udostępnianie danych
 Aplikacja korzysta z opisanych niżej usług podmiotów trzecich. Deweloper nie ma bezpośredniego dostępu do danych, które zbierają te usługi. Przy płatnościach (C), zapisie w chmurze (D) i automatycznej kopii zapasowej Androida dane trafiają na konto Google Użytkownika, a Google przetwarza je jako odrębny administrator, według własnej polityki prywatności (odnośnik w punkcie A).
@@ -93,7 +93,7 @@ Aplikacja korzysta z usług Google Play do obsługi zakupów w aplikacji. Dewelo
 Po połączeniu gry z Google Play Games postęp Użytkownika jest dodatkowo zapisywany w jego profilu Play Games („Zapisane gry”), w infrastrukturze Google i powiązany z jego kontem Google. Dzięki temu postęp zostaje zachowany przy zmianie telefonu lub ponownej instalacji gry.
 
 * **Dobrowolność połączenia:** Aplikacja nigdy nie wymusza logowania. Ciche logowanie następuje wyłącznie wtedy, gdy Użytkownik wcześniej włączył automatyczne logowanie w grach w ustawieniach Google Play Games. W przeciwnym razie żadne dane nie są wysyłane, dopóki Użytkownik nie wybierze „Połącz” w ustawieniach Aplikacji (sekcja „Kopia w chmurze”).
-* **Zakres kopiowanych danych:** statystyki gier, najdłuższa seria, zamrożenia serii, zasoby w grze (zapasy narzędzi oraz liczniki monet: zdobytych, kupionych i wydanych), medale plansz dnia (przyznawane co tydzień), osiągnięcia, postęp w wyzwaniach (ukończone plansze dnia, tygodnia i miesiąca oraz stan nadrabiania pominiętych dni), odblokowane motywy, aktywny „Dzień bez reklam”, a także ustawienia gry i preferencje powiadomień, zgoda na raporty o błędach i wydajności oraz informacja o zaakceptowanej wersji dokumentów prawnych. Kopia zawiera też nazwę modelu urządzenia, z którego została zapisana, oraz numer wersji Aplikacji.
+* **Zakres kopiowanych danych:** statystyki gier (wyniki wraz z rozwiązanymi planszami), najdłuższa seria, zamrożenia serii, zasoby w grze (zapasy narzędzi oraz liczniki monet: zdobytych, kupionych i wydanych), medale plansz dnia (przyznawane co tydzień), osiągnięcia, postęp w wyzwaniach (ukończone plansze dnia, tygodnia i miesiąca oraz stan nadrabiania pominiętych dni), odblokowane motywy, aktywny „Dzień bez reklam”, a także ustawienia gry i preferencje powiadomień, zgoda na raporty o błędach i wydajności oraz informacja o zaakceptowanej wersji dokumentów prawnych, informacje o tym, które komunikaty i wskazówki Użytkownik już widział, oraz o odebranych jednorazowych bonusach. Kopia zawiera też nazwę modelu urządzenia, z którego została zapisana, oraz numer wersji Aplikacji.
 * **Zakupy w kopii:** Kopia zawiera identyfikatory transakcji zakupów Google Play (tokeny zakupów) i liczbę monet z każdego zakupu. Dzięki nim ten sam zakup nie zostanie naliczony dwa razy ani zgubiony przy scalaniu kopii z kilku urządzeń. Zawartość zakupów zużywalnych (worki monet, a w starszych wersjach Aplikacji także pakiety narzędzi) oraz to, co Użytkownik kupił za monety, odtwarza właśnie ta kopia. Zakupy jednorazowe, takie jak „Usuń reklamy”, przywraca sklep Google Play. Dane karty i płatności nie trafiają do kopii.
 * **Zgody reklamowe (CMP/TCF) nie są kopiowane.** Pozostają na urządzeniu, więc na nowym telefonie Użytkownik podejmuje tę decyzję od nowa.
 * **Dane otrzymywane z Play Games:** identyfikator gracza oraz nazwa wyświetlana Play Games. Służą wyłącznie do pokazania, z jakim profilem gra jest połączona. Deweloper nadal nie posiada serwera (backendu), nie ma dostępu do konta Google Użytkownika ani możliwości odczytania tych kopii poza urządzeniem.
@@ -140,12 +140,12 @@ Aplikacja stosuje **dwa oddzielne mechanizmy zbierania zgody:**
    * Użytkownik decyduje w nim o zgodzie na **przechowywanie informacji na urządzeniu** (TCF Purpose 1), od której zależą **analityka** i reklamy, oraz o **personalizacji reklam**.
    * Analityka (`analytics_storage`) wymaga zgody na cel 1. Sygnały reklamowe wymagają zgody dla Google jako dostawcy oraz: `ad_storage` — celu 1, `ad_user_data` — celów 1 i 7, `ad_personalization` — celów 3 i 4. Użytkownik może więc zgodzić się na analitykę i odmówić personalizacji reklam.
    * Brak odpowiedzi, błąd odczytu albo brak połączenia Aplikacja traktuje jak odmowę.
-   * Formularz CMP można ponownie otworzyć przyciskiem „Zarządzaj zgodami” (ścieżka w sekcji 5).
+   * Formularz CMP można ponownie otworzyć przyciskiem „Zarządzaj zgodami” (sekcja 5).
 
 2. **Formularz powitalny (raporty błędów i wydajności):**
    * Wyświetlany przy pierwszym uruchomieniu, osobno od CMP.
    * Użytkownik decyduje o włączeniu **Firebase Crashlytics** (raporty o błędach) i **Firebase Performance** (dane o wydajności).
-   * Decyzję można zmienić w dowolnym momencie w karcie „Stabilność i wydajność” (ścieżka w sekcji 5).
+   * Decyzję można zmienić w dowolnym momencie w karcie „Stabilność i wydajność” (sekcja 5).
 
 Jeśli Użytkownik z EOG, Wielkiej Brytanii lub Szwajcarii nie wyrazi zgody:
 * Do Google Firebase i AdMob nie trafiają identyfikatory urządzenia ani dane służące do personalizacji reklam. Reklamy ograniczone (sekcja 3A) wymagają jedynie przesłania danych technicznych żądania reklamy, w tym adresu IP.
